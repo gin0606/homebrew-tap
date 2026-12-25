@@ -1,6 +1,6 @@
 cask "ediro" do
-  version "0.2.0"
-  sha256 "ed03860e6da90bc76c51499d162b52ce8888befa4796b266d839fe51453661f4"
+  version "0.2.1"
+  sha256 "2b50029aa4bacd3e724441a3fb6798f3777e2ee0d5fc1c92baa4f34f5893dce0"
 
   url "https://github.com/gin0606/ediro/releases/download/v#{version}/Ediro-#{version}.zip"
   name "Ediro"
