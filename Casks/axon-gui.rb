@@ -1,6 +1,6 @@
 cask "axon-gui" do
-  version "0.8.0"
-  sha256 "394ea6e25e18775afa0d2ce89f94b1e9561661f3189c0db4379280bf368ee108"
+  version "0.8.1"
+  sha256 "d92b4a94f96cf85922f63290319bfe810e62453f510be2defe87f076e5a8cce5"
 
   url "https://github.com/gin0606/axon/releases/download/v#{version}/axon-gui-v#{version}-aarch64-apple-darwin.zip"
   name "Axon"
